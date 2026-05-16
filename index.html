@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dino Runner Simples</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-wrapper">
+    <h1>Dino Runner com Algoritmo Genetico</h1>
+    <p class="hint">M: alternar IA/manual | Manual: Espaco/Seta cima pula, Seta baixo abaixa.</p>
+    <section class="controls">
+      <label class="control-item">
+        Modo
+        <select id="modeSelect">
+          <option value="ai">IA (Treino)</option>
+          <option value="manual">Manual (Teclado)</option>
+        </select>
+      </label>
+      <label class="control-item">
+        Velocidade Simulacao
+        <input id="simSpeedRange" type="range" min="0.5" max="4" step="0.1" value="1">
+        <span id="simSpeedValue">1.0x</span>
+      </label>
+      <button id="pauseBtn" type="button">Pausar</button>
+      <button id="resetBtn" type="button">Resetar</button>
+      <label class="control-check">
+        <input id="colorToggle" type="checkbox" checked>
+        Itens coloridos
+      </label>
+    </section>
+
+    <section id="game" class="game">
+      <div id="ground" class="ground"></div>
+      <div id="scoreBoard" class="score">Pontos: 0</div>
+      <div id="speedBoard" class="speed">Velocidade: 1.0x</div>
+      <div id="generationBoard" class="generation">Geracao: 1 | Vivos: 100</div>
+      <div id="message" class="message">Treinando...</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
